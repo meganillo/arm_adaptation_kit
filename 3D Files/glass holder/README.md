@@ -1,6 +1,6 @@
 # Glass holder adapter
 
-![alt text](https://github.com/meganillo/arm_adaptation_kit/tree/main/Pictures/glass_holder.jpg)
+<img width="300" alt="glass holder" src="https://github.com/meganillo/arm_adaptation_kit/blob/main/Pictures/glass_holder.jpg">
 
 (The 3D part will be upload soon)
 

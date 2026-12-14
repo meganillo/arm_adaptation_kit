@@ -4,7 +4,9 @@ This wristband is the main part in wich attach other adapters like tableware and
 
 # Wristband
 
-![alt text](https://github.com/meganillo/arm_adaptation_kit/tree/main/Pictures/wristband_alone.jpg)
+<img width="300" alt="wristband" src="https://github.com/meganillo/arm_adaptation_kit/blob/main/Pictures/wristband_alone.jpg">
+
+
 The wristband uses magnetic latches foun typically in handbags and normal strips. In the first design I left loose strips at the end so the person can deattach the wristand with their mouths.
 The attachments also have a long wall so it can be bitten to be deattached from the wristband too (the firm attachment haven't been tested with the mouth).
 I've added a cork layer between the arm and the wristband but it's not really necesary tho.
