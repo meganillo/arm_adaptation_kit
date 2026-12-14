@@ -6,7 +6,7 @@ The boa ratchet is a symple twist-to-tight pull-to-disengage mechanism that when
 
 <img width="300" alt="boa ratchet" src="https://github.com/meganillo/arm_adaptation_kit/blob/main/Pictures/boa_ratchet.jpg">
 
-The specific ratchet I used was (this one)[https://www.amazon.es/dp/B0H2V428LS?ref=ppx_yo2ov_dt_b_fed_asin_title]
+The specific ratchet I used was [this one](https://www.amazon.es/dp/B0H2V428LS?ref=ppx_yo2ov_dt_b_fed_asin_title)
 
 There are 2 parts, the atatchment and the lever that are printed in diffrerent parts. It uses 2 10mm M2 screws to attatch the lever.
 
