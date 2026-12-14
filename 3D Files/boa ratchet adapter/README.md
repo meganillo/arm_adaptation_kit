@@ -2,7 +2,7 @@
 
 The boa ratchet is a symple twist-to-tight pull-to-disengage mechanism that when I saw it I thought "hey, the twisting is very easy to use for someone without arms, but the pull-to-disengage has to be modified to be another pushbutton" so thats what this is. Its a modification to be implemented anywhere you want, from the wristband in this repo, to the glass/bottle holder to the shoes (as the mechanism intended I guess).
 
-<img width="800" alt="boa ratchet" src="https://github.com/meganillo/arm_adaptation_kit/tree/main/Pictures/boa_ratchet.jpg">
+<img width="300" alt="boa ratchet" src="https://github.com/meganillo/arm_adaptation_kit/tree/main/Pictures/boa_ratchet.jpg">
 
 ![boa ratchet](https://github.com/meganillo/arm_adaptation_kit/tree/main/Pictures/boa_ratchet.jpg "it lacks the wire/strand in the picture")
 
