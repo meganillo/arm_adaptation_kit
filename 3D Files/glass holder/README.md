@@ -1,8 +1,9 @@
 # Glass holder adapter
 
+3D PRINTED MODELS ARE NOT YET UPLODAED BUT WILL BE SOON
+
 <img width="300" alt="glass holder" src="https://github.com/meganillo/arm_adaptation_kit/blob/main/Pictures/glass_holder.jpg">
 
-(The 3D part will be upload soon)
 
 The glass holder is an adaptation to hold different glasses or bottles with the stupms, so the person doesn't need to put an implementation in their body in order to drink, just let it be in their bottle or wherever and drink when you need. 
 
